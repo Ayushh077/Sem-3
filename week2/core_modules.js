@@ -37,19 +37,28 @@
 // console.log(hash)
 // console.log(hash)
 
-dns.lookup("www.google.com", (err, address, family) => {
-    if(err){
-        console.log(err);
-    } else {
-        console.log(address);
-        console.log(family);
-    }
-})
+// dns.lookup("www.google.com", (err, address, family) => {
+//     if(err){
+//         console.log(err);
+//     } else {
+//         console.log(address);
+//         console.log(family);
+//     }
+// })
 
-dns.reverse("8.8.8.8", (err, hostnames) => {
-    if(err){
-        console.log(err);
-    } else {
-        console.log(hostnames);
-    }
-})
+// dns.reverse("8.8.8.8", (err, hostnames) => {
+//     if(err){
+//         console.log(err);
+//     } else {
+//         console.log(hostnames);
+//     }
+// })
+// const data=process.argv;
+// console.log(data[2],data[3])
+
+// console.log(process.version);
+// console.log()
+
+
+
+
